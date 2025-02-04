@@ -15,10 +15,6 @@ public interface WebhookService {
 
 	List<DispositivoDTO> obtenerDatos(UserLoggedDTO userLogged, String contexto, String url) throws Exception;
 
-	List<DispositivoDTO> getDispositivos(UserLoggedDTO userLogged, String contexto, boolean isRadar);
-
-	boolean getDispositivosWithRelay(UserLoggedDTO userLogged, String contexto, String serieEquipo);
-	
 	String senderRequest(SenderRequest senderRequest) throws Exception;
 
 }
