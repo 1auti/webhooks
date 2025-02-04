@@ -11,12 +11,12 @@
 	</parent>
 
 	<groupId>ar.com.algtech</groupId>
-	<artifactId>dispositivos-api</artifactId>
+	<artifactId>webhookes-api</artifactId>
 	<version>1.0.0</version>
 	<packaging>jar</packaging>
 
-	<name>Dispisitivos Api</name>
-	<description>DISPOSITIVOS Api Service</description>
+	<name>WebHookES</name>
+	<description>WebHook para Envialo Simple</description>
 
 
 	<properties>
